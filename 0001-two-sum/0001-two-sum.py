@@ -6,13 +6,12 @@ class Solution(object):
         :rtype: List[int]
         """
         hmap = {}
-        
-        for i, n in enumerate(nums):
-            complement = target - n
+
+        for i in range(len(nums)):
+            complement = target - nums[i]
             if hmap.get(complement) is not None:
-                return [hmap[complement], i]
-            
-            hmap[n] = i
-        
-        return False
-                    
+                return [i, hmap[complement]]
+            hmap[nums[i]] = i
+
+
+
