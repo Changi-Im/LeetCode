@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Changi-Im/LeetCode/tree/master/0070-climbing-stairs) |
 | [0392-is-subsequence](https://github.com/Changi-Im/LeetCode/tree/master/0392-is-subsequence) |
 ## Binary Search
 |  |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Changi-Im/LeetCode/tree/master/0002-add-two-numbers) |
+| [0070-climbing-stairs](https://github.com/Changi-Im/LeetCode/tree/master/0070-climbing-stairs) |
 ## Recursion
 |  |
 | ------- |
@@ -76,4 +78,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/Changi-Im/LeetCode/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/Changi-Im/LeetCode/tree/master/0695-max-area-of-island) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Changi-Im/LeetCode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
