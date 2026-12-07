@@ -43,12 +43,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Changi-Im/LeetCode/tree/master/0001-two-sum) |
 | [0138-copy-list-with-random-pointer](https://github.com/Changi-Im/LeetCode/tree/master/0138-copy-list-with-random-pointer) |
+| [0146-lru-cache](https://github.com/Changi-Im/LeetCode/tree/master/0146-lru-cache) |
 ## Linked List
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Changi-Im/LeetCode/tree/master/0002-add-two-numbers) |
 | [0092-reverse-linked-list-ii](https://github.com/Changi-Im/LeetCode/tree/master/0092-reverse-linked-list-ii) |
 | [0138-copy-list-with-random-pointer](https://github.com/Changi-Im/LeetCode/tree/master/0138-copy-list-with-random-pointer) |
+| [0146-lru-cache](https://github.com/Changi-Im/LeetCode/tree/master/0146-lru-cache) |
 ## Math
 |  |
 | ------- |
@@ -82,4 +84,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Changi-Im/LeetCode/tree/master/0070-climbing-stairs) |
+## Design
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/Changi-Im/LeetCode/tree/master/0146-lru-cache) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/Changi-Im/LeetCode/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
