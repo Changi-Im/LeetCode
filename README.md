@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Changi-Im/LeetCode/tree/master/0015-3sum) |
 | [0035-search-insert-position](https://github.com/Changi-Im/LeetCode/tree/master/0035-search-insert-position) |
 | [0049-group-anagrams](https://github.com/Changi-Im/LeetCode/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/Changi-Im/LeetCode/tree/master/0056-merge-intervals) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Changi-Im/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0200-number-of-islands](https://github.com/Changi-Im/LeetCode/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/Changi-Im/LeetCode/tree/master/0695-max-area-of-island) |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Changi-Im/LeetCode/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/Changi-Im/LeetCode/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/Changi-Im/LeetCode/tree/master/0056-merge-intervals) |
 ## Sliding Window
 |  |
 | ------- |
@@ -119,4 +121,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Changi-Im/LeetCode/tree/master/0020-valid-parentheses) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/Changi-Im/LeetCode/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
